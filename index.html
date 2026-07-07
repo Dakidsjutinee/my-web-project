@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Fitness Studio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pulseNeon: "#00f2fe",
+              pulseDark: "#0f172a",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 font-sans">
+    <nav class="bg-pulseDark text-white sticky top-0 z-50 shadow-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex-shrink-0">
+            <span class="text-xl font-black tracking-wider text-pulseNeon"
+              >PULSE.</span
+            >
+          </div>
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-4">
+              <a
+                href="#hero"
+                class="hover:text-pulseNeon px-3 py-2 rounded-md text-sm font-medium transition"
+                >Home</a
+              >
+              <a
+                href="#services"
+                class="hover:text-pulseNeon px-3 py-2 rounded-md text-sm font-medium transition"
+                >Services</a
+              >
+              <a
+                href="#footer"
+                class="hover:text-pulseNeon px-3 py-2 rounded-md text-sm font-medium transition"
+                >Contact</a
+              >
+            </div>
+          </div>
+          <div class="md:hidden">
+            <button
+              id="mobile-menu-btn"
+              class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-slate-800 px-2 pt-2 pb-3 space-y-1 sm:px-3"
+      >
+        <a
+          href="#hero"
+          class="block text-white hover:bg-slate-700 px-3 py-2 rounded-md text-base font-medium"
+          >Home</a
+        >
+        <a
+          href="#services"
+          class="block text-white hover:bg-slate-700 px-3 py-2 rounded-md text-base font-medium"
+          >Services</a
+        >
+        <a
+          href="#footer"
+          class="block text-white hover:bg-slate-700 px-3 py-2 rounded-md text-base font-medium"
+          >Contact</a
+        >
+      </div>
+    </nav>
+
+    <header
+      id="hero"
+      class="bg-gradient-to-r from-pulseDark to-slate-900 text-white py-24 px-4 text-center"
+    >
+      <div class="max-w-3xl mx-auto">
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">
+          Crush Your Goals.
+          <span class="text-pulseNeon">Find Your Rhythm.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-300 mb-8">
+          An elite functional fitness space engineered to unlock your absolute
+          maximum strength, mental clarity, and athletic performance.
+        </p>
+        <a
+          href="#services"
+          class="inline-block bg-pulseNeon text-pulseDark font-bold px-8 py-3 rounded-full shadow-lg transform hover:scale-105 transition duration-300"
+        >
+          Claim Free Pass
+        </a>
+      </div>
+    </header>
+
+    <main id="services" class="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8">
+      <h2
+        class="text-3xl font-black text-center text-pulseDark mb-12 uppercase tracking-wide"
+      >
+        Transform Your Routine
+      </h2>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
+      >
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300"
+        >
+          <img
+            class="w-full h-48 object-cover"
+            src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600"
+            alt="HIIT Training"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-pulseDark">
+              High-Intensity HIIT
+            </h3>
+            <p class="text-sm text-slate-600">
+              Torches calories and accelerates your cardiovascular endurance
+              using dynamic functional intervals.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300"
+        >
+          <img
+            class="w-full h-48 object-cover"
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600"
+            alt="Strength Training"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-pulseDark">
+              Strength & Power
+            </h3>
+            <p class="text-sm text-slate-600">
+              Master barbell mechanics, heavy compound movements, and build
+              dense, functional muscle groups.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300"
+        >
+          <img
+            class="w-full h-48 object-cover"
+            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600"
+            alt="Yoga Mobility"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-pulseDark">
+              Flow & Mobility
+            </h3>
+            <p class="text-sm text-slate-600">
+              Deep corrective movement structures meant to enhance range of
+              motion and speed up recovery cycles.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300"
+        >
+          <img
+            class="w-full h-48 object-cover"
+            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600"
+            alt="Nutrition Coaching"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-pulseDark">
+              Nutrition Guides
+            </h3>
+            <p class="text-sm text-slate-600">
+              Custom tailored dietary strategies generated to perfectly match
+              your caloric output goals.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer" class="bg-pulseDark text-slate-400 text-center py-6">
+      <div class="max-w-7xl mx-auto px-4">
+        <p class="text-sm">
+          &copy; 2026 Pulse Fitness Studio. By Adriel Justine Danga
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("mobile-menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
